@@ -1,0 +1,5 @@
+E:/GD32/Clion/UART_to_RS485/.environment-check/release/CMakeFiles/UART_to_RS485.dir
+E:/GD32/Clion/UART_to_RS485/.environment-check/release/CMakeFiles/flash.dir
+E:/GD32/Clion/UART_to_RS485/.environment-check/release/CMakeFiles/gdb-server.dir
+E:/GD32/Clion/UART_to_RS485/.environment-check/release/CMakeFiles/edit_cache.dir
+E:/GD32/Clion/UART_to_RS485/.environment-check/release/CMakeFiles/rebuild_cache.dir

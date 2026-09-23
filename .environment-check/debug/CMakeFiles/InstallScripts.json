@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/GD32/Clion/UART_to_RS485/.environment-check/debug/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

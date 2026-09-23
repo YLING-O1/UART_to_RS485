@@ -1,0 +1,164 @@
+[
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\HLY\\Src\\UART_to_RS485.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\HLY\\Src\\UART_to_RS485.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\HLY\\Src\\UART_to_RS485.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\HLY\\Src\\UART_to_RS485.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\src\\gd32e230c_eval.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\src\\gd32e230c_eval.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\src\\gd32e230c_eval.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\src\\gd32e230c_eval.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\src\\gd32e23x_it.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\src\\gd32e23x_it.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\src\\gd32e23x_it.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\src\\gd32e23x_it.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\src\\main.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\src\\main.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\src\\main.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\src\\main.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\src\\systick.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\src\\systick.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\src\\systick.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\src\\systick.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_adc.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_adc.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_adc.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_adc.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_cmp.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_cmp.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_cmp.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_cmp.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_crc.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_crc.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_crc.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_crc.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_dbg.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_dbg.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_dbg.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_dbg.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_dma.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_dma.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_dma.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_dma.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_exti.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_exti.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_exti.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_exti.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_fmc.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_fmc.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_fmc.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_fmc.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_fwdgt.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_fwdgt.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_fwdgt.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_fwdgt.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_gpio.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_gpio.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_gpio.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_gpio.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_i2c.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_i2c.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_i2c.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_i2c.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_misc.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_misc.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_misc.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_misc.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_pmu.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_pmu.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_pmu.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_pmu.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_rcu.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_rcu.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_rcu.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_rcu.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_rtc.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_rtc.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_rtc.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_rtc.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_spi.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_spi.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_spi.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_spi.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_syscfg.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_syscfg.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_syscfg.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_syscfg.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_timer.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_timer.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_timer.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_timer.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_usart.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_usart.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_usart.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_usart.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_wwdgt.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_wwdgt.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_wwdgt.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\GD32E23x_standard_peripheral\\Source\\gd32e23x_wwdgt.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\CMSIS\\GD\\GD32E23x\\Source\\system_gd32e23x.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\CMSIS\\GD\\GD32E23x\\Source\\system_gd32e23x.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\CMSIS\\GD\\GD32E23x\\Source\\system_gd32e23x.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\CMSIS\\GD\\GD32E23x\\Source\\system_gd32e23x.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -Os -DNDEBUG -O3 -DNDEBUG -std=gnu11 -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -fsigned-char -Wall -Wextra -Os -o CMakeFiles\\UART_to_RS485.dir\\Firmware\\CMSIS\\GD\\GD32E23x\\Source\\syscalls.c.obj -c E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\CMSIS\\GD\\GD32E23x\\Source\\syscalls.c",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\Firmware\\CMSIS\\GD\\GD32E23x\\Source\\syscalls.c",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\Firmware\\CMSIS\\GD\\GD32E23x\\Source\\syscalls.c.obj"
+},
+{
+  "directory": "E:/GD32/Clion/UART_to_RS485/.environment-check/release",
+  "command": "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe -DGD32E230 -DGD_ECLIPSE_GCC -DUSE_STDPERIPH_DRIVER -IE:/GD32/Clion/UART_to_RS485/inc -IE:/GD32/Clion/UART_to_RS485/HLY/Inc -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS -IE:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Include -IE:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Include -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -O3 -DNDEBUG -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -ffunction-sections -fdata-sections -g3 -o CMakeFiles\\UART_to_RS485.dir\\gcc_startup\\startup_gd32e23x.S.obj -c E:\\GD32\\Clion\\UART_to_RS485\\gcc_startup\\startup_gd32e23x.S",
+  "file": "E:\\GD32\\Clion\\UART_to_RS485\\gcc_startup\\startup_gd32e23x.S",
+  "output": "CMakeFiles\\UART_to_RS485.dir\\gcc_startup\\startup_gd32e23x.S.obj"
+}
+]

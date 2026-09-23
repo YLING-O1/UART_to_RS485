@@ -1,0 +1,43 @@
+[0/2] Re-checking globbed directories...
+[1/1] Cleaning all built files...
+Cleaning... 30 files.
+
+[0/2] Re-checking globbed directories...
+[1/28] Building C object CMakeFiles/UART_to_RS485.dir/HLY/Src/UART_to_RS485.c.obj
+[2/28] Building C object CMakeFiles/UART_to_RS485.dir/src/gd32e23x_it.c.obj
+[3/28] Building C object CMakeFiles/UART_to_RS485.dir/src/gd32e230c_eval.c.obj
+[4/28] Building C object CMakeFiles/UART_to_RS485.dir/src/main.c.obj
+[5/28] Building C object CMakeFiles/UART_to_RS485.dir/src/systick.c.obj
+[6/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_cmp.c.obj
+[7/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_crc.c.obj
+[8/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_dbg.c.obj
+[9/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_adc.c.obj
+[10/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_exti.c.obj
+[11/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_fwdgt.c.obj
+[12/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_dma.c.obj
+[13/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_fmc.c.obj
+[14/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_misc.c.obj
+[15/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_gpio.c.obj
+[16/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_i2c.c.obj
+[17/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_pmu.c.obj
+[18/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_syscfg.c.obj
+[19/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_rcu.c.obj
+[20/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_rtc.c.obj
+[21/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_spi.c.obj
+[22/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_wwdgt.c.obj
+[23/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/CMSIS/GD/GD32E23x/Source/system_gd32e23x.c.obj
+[24/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_usart.c.obj
+[25/28] Building ASM object CMakeFiles/UART_to_RS485.dir/gcc_startup/startup_gd32e23x.S.obj
+[26/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_timer.c.obj
+[27/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c.obj
+[28/28] Linking C executable UART_to_RS485.elf; Generating HEX/BIN and reporting firmware size
+Memory region         Used Size  Region Size  %age Used
+
+           FLASH:        7132 B        32 KB     21.77%
+
+             RAM:        3544 B         6 KB     57.68%
+
+   text	   data	    bss	    dec	    hex	filename
+
+   7032	    100	   3444	  10576	   2950	E:/GD32/Clion/UART_to_RS485/cmake-build-release/UART_to_RS485.elf
+

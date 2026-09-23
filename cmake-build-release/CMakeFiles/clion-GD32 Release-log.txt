@@ -1,0 +1,4 @@
+"E:\Clion\CLion 2026.1\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Release --preset gd32-release -S E:\GD32\Clion\UART_to_RS485 -B E:\GD32\Clion\UART_to_RS485\cmake-build-release
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: E:/GD32/Clion/UART_to_RS485/cmake-build-release

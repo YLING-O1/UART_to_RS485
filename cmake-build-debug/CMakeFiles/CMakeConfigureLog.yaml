@@ -1,0 +1,818 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:228 (message)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      The target system is: Generic -  - arm
+      The host system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe 
+      Build flags: -mcpu=cortex-m23;-mthumb;-mfloat-abi=soft
+      Id flags:  
+      
+      The output was:
+      1
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-exit.o): in function `exit':
+      (.text.exit+0x1a): undefined reference to `_exit'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_exit): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-exit.o)
+      (.text.exit+0x1a): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-closer.o): in function `_close_r':
+      (.text._close_r+0x12): undefined reference to `_close'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_close): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-closer.o)
+      (.text._close_r+0x12): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-lseekr.o): in function `_lseek_r':
+      (.text._lseek_r+0x16): undefined reference to `_lseek'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_lseek): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-lseekr.o)
+      (.text._lseek_r+0x16): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-readr.o): in function `_read_r':
+      (.text._read_r+0x16): undefined reference to `_read'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_read): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-readr.o)
+      (.text._read_r+0x16): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-writer.o): in function `_write_r':
+      (.text._write_r+0x16): undefined reference to `_write'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_write): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-writer.o)
+      (.text._write_r+0x16): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-sbrkr.o): in function `_sbrk_r':
+      (.text._sbrk_r+0x12): undefined reference to `_sbrk'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_sbrk): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-sbrkr.o)
+      (.text._sbrk_r+0x12): dangerous relocation: unsupported relocation
+      collect2.exe: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe 
+      Build flags: -mcpu=cortex-m23;-mthumb;-mfloat-abi=soft
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is GNU, found in:
+        E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/3.28.1/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:1131 (message)"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineASMCompiler.cmake:131 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      arm-none-eabi-gcc.exe (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623
+      Copyright (C) 2024 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-m9w3ue"
+      binary: "E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-m9w3ue"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-mcpu=cortex-m23 -mthumb -mfloat-abi=soft"
+      CMAKE_C_FLAGS_DEBUG: "-Og -g3 -g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-m9w3ue'
+        
+        Run Build Command(s): E:/STM32CubeCLT/STM32CubeCLT_1.21.0/Ninja/bin/ninja.exe -v cmTC_78046
+        [1/2] E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe   -mcpu=cortex-m23 -mthumb -mfloat-abi=soft    -v -o CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj -c E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe
+        Target: arm-none-eabi
+        Configured with: /build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/src/gcc/configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --target=arm-none-eabi --prefix=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw --libexecdir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/lib --infodir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/info --mandir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/man --htmldir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/html --pdfdir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/pdf --enable-languages=c,c++ --enable-mingw-wildcard --disable-decimal-float --disable-libffi --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libssp --disable-libstdcxx-pch --disable-nls --disable-shared --disable-threads --disable-tls --with-gnu-as --with-gnu-ld --with-headers=yes --with-newlib --with-python-dir=share/gcc-arm-none-eabi --with-sysroot=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/arm-none-eabi --with-libiconv-prefix=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-gmp=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-mpfr=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-mpc=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-isl=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-host-libstdcxx='-static-libgcc -Wl,-Bstatic,-lstdc++,-Bdynamic -lm' --with-pkgversion='GNU Tools for STM32 14.3.rel1.20251027-0700' --with-multilib-list=rmprofile,aprofile
+        Thread model: single
+        Supported LTO compression algorithms: zlib
+        gcc version 14.3.1 20250623 (GNU Tools for STM32 14.3.rel1.20251027-0700) 
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_78046.dir/'
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v8-m.base/nofp -iprefix E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/ -isysroot E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi -D__USES_INITFINI__ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_78046.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -mlibarch=armv8-m.base -march=armv8-m.base -version -o C:\\Users\\34285\\AppData\\Local\\Temp\\ccOfQguT.s
+        GNU C17 (GNU Tools for STM32 14.3.rel1.20251027-0700) version 14.3.1 20250623 (arm-none-eabi)
+        	compiled by GNU C version 7.3-win32 20180312, GMP version 6.2.1, MPFR version 3.1.6, MPC version 1.0.3, isl version isl-0.15-1-g835ea3a-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/lib/gcc/arm-none-eabi/14.3.1/../../../../include"
+        ignoring nonexistent directory "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi/usr/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/include
+         E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/include-fixed
+         E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include-fixed
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include
+        End of search list.
+        Compiler executable checksum: 6ff0de7787db02762f469a6076f3ba78
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_78046.dir/'
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv8-m.base -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj C:\\Users\\34285\\AppData\\Local\\Temp\\ccOfQguT.s
+        GNU assembler version 2.44.0 (arm-none-eabi) using BFD version (GNU Tools for STM32 14.3.rel1.20251027-0700) 2.44.0.20250616
+        COMPILER_PATH=E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/
+        LIBRARY_PATH=E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v8-m.base/nofp/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../arm-none-eabi/lib/thumb/v8-m.base/nofp/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../arm-none-eabi/lib/
+        COLLECT_GCC_OPTIONS='-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.'\x0d
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\CMake\\bin\\cmake.exe -E rm -f libcmTC_78046.a && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-ar.exe qc libcmTC_78046.a  CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-ranlib.exe libcmTC_78046.a && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/include]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
+        end of search list found
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/include] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/include-fixed] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/arm-none-eabi/include]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include-fixed] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/arm-none-eabi/include]
+        implicit include dirs: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include-fixed;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/arm-none-eabi/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(arm-none-eabi-ld\\.exe|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: 'E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-m9w3ue']
+        ignore line: []
+        ignore line: [Run Build Command(s): E:/STM32CubeCLT/STM32CubeCLT_1.21.0/Ninja/bin/ninja.exe -v cmTC_78046]
+        ignore line: [[1/2] E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe   -mcpu=cortex-m23 -mthumb -mfloat-abi=soft    -v -o CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj -c E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe]
+        ignore line: [Target: arm-none-eabi]
+        ignore line: [Configured with: /build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/src/gcc/configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --target=arm-none-eabi --prefix=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw --libexecdir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/lib --infodir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/info --mandir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/man --htmldir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/html --pdfdir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/pdf --enable-languages=c,c++ --enable-mingw-wildcard --disable-decimal-float --disable-libffi --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libssp --disable-libstdcxx-pch --disable-nls --disable-shared --disable-threads --disable-tls --with-gnu-as --with-gnu-ld --with-headers=yes --with-newlib --with-python-dir=share/gcc-arm-none-eabi --with-sysroot=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/arm-none-eabi --with-libiconv-prefix=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-gmp=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-mpfr=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-mpc=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-isl=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-host-libstdcxx='-static-libgcc -Wl,-Bstatic,-lstdc++,-Bdynamic -lm' --with-pkgversion='GNU Tools for STM32 14.3.rel1.20251027-0700' --with-multilib-list=rmprofile,aprofile]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 14.3.1 20250623 (GNU Tools for STM32 14.3.rel1.20251027-0700) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_78046.dir/']
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v8-m.base/nofp -iprefix E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/ -isysroot E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi -D__USES_INITFINI__ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_78046.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -mlibarch=armv8-m.base -march=armv8-m.base -version -o C:\\Users\\34285\\AppData\\Local\\Temp\\ccOfQguT.s]
+        ignore line: [GNU C17 (GNU Tools for STM32 14.3.rel1.20251027-0700) version 14.3.1 20250623 (arm-none-eabi)]
+        ignore line: [	compiled by GNU C version 7.3-win32 20180312  GMP version 6.2.1  MPFR version 3.1.6  MPC version 1.0.3  isl version isl-0.15-1-g835ea3a-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/lib/gcc/arm-none-eabi/14.3.1/../../../../include"]
+        ignore line: [ignoring nonexistent directory "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi/usr/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/include]
+        ignore line: [ E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+        ignore line: [ E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include]
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 6ff0de7787db02762f469a6076f3ba78]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_78046.dir/']
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv8-m.base -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj C:\\Users\\34285\\AppData\\Local\\Temp\\ccOfQguT.s]
+        ignore line: [GNU assembler version 2.44.0 (arm-none-eabi) using BFD version (GNU Tools for STM32 14.3.rel1.20251027-0700) 2.44.0.20250616]
+        ignore line: [COMPILER_PATH=E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/]
+        ignore line: [LIBRARY_PATH=E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v8-m.base/nofp/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../arm-none-eabi/lib/thumb/v8-m.base/nofp/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../arm-none-eabi/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.'\x0d]
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\CMake\\bin\\cmake.exe -E rm -f libcmTC_78046.a && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-ar.exe qc libcmTC_78046.a  CMakeFiles/cmTC_78046.dir/CMakeCCompilerABI.c.obj && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-ranlib.exe libcmTC_78046.a && cd ."]
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:207 (message)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      The target system is: Generic -  - arm
+      The host system is: Windows - 10.0.26200 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:8 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/"
+    found: "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "E:\\Clion\\CLion 2026.1\\bin\\mingw\\bin"
+        - "F:\\VM\\bin\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\stlink_server"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\CMake\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\st-arm-clang\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\Ninja\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\STLink-gdb-server\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\STM32CubeProgrammer\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\8.1\\Windows Performance Toolkit\\"
+        - "E:\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "E:\\cmd_command"
+        - "D:\\MATLAB_R2025a\\runtime\\win64"
+        - "D:\\MATLAB_R2025a\\bin"
+        - "C:\\Users\\34285\\.local\\bin"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "C:\\Users\\34285\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\34285\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "E:\\VS User\\Microsoft VS Code\\bin"
+        - "E:\\Clion\\CLion 2026.1\\bin"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "D:\\cursor\\cursor\\resources\\app\\bin"
+        - "E:\\Clion\\CLion 2026.1\\bin\\ninja\\win\\x64"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/UART_to_RS485"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe 
+      Build flags: -mcpu=cortex-m23;-mthumb;-mfloat-abi=soft
+      Id flags:  
+      
+      The output was:
+      1
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-exit.o): in function `exit':
+      (.text.exit+0x1a): undefined reference to `_exit'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_exit): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-exit.o)
+      (.text.exit+0x1a): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-closer.o): in function `_close_r':
+      (.text._close_r+0x12): undefined reference to `_close'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_close): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-closer.o)
+      (.text._close_r+0x12): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-lseekr.o): in function `_lseek_r':
+      (.text._lseek_r+0x16): undefined reference to `_lseek'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_lseek): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-lseekr.o)
+      (.text._lseek_r+0x16): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-readr.o): in function `_read_r':
+      (.text._read_r+0x16): undefined reference to `_read'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_read): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-readr.o)
+      (.text._read_r+0x16): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-writer.o): in function `_write_r':
+      (.text._write_r+0x16): undefined reference to `_write'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_write): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-writer.o)
+      (.text._write_r+0x16): dangerous relocation: unsupported relocation
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-sbrkr.o): in function `_sbrk_r':
+      (.text._sbrk_r+0x12): undefined reference to `_sbrk'
+      E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: (_sbrk): Unknown destination type (ARM/Thumb) in E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp\\libc.a(libc_a-sbrkr.o)
+      (.text._sbrk_r+0x12): dangerous relocation: unsupported relocation
+      collect2.exe: error: ld returned 1 exit status
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:8 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/"
+    found: "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "E:\\Clion\\CLion 2026.1\\bin\\mingw\\bin"
+        - "F:\\VM\\bin\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\stlink_server"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\CMake\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\st-arm-clang\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\Ninja\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\STLink-gdb-server\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\STM32CubeProgrammer\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\8.1\\Windows Performance Toolkit\\"
+        - "E:\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "E:\\cmd_command"
+        - "D:\\MATLAB_R2025a\\runtime\\win64"
+        - "D:\\MATLAB_R2025a\\bin"
+        - "C:\\Users\\34285\\.local\\bin"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "C:\\Users\\34285\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\34285\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "E:\\VS User\\Microsoft VS Code\\bin"
+        - "E:\\Clion\\CLion 2026.1\\bin"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "D:\\cursor\\cursor\\resources\\app\\bin"
+        - "E:\\Clion\\CLion 2026.1\\bin\\ninja\\win\\x64"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/UART_to_RS485"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe 
+      Build flags: -mcpu=cortex-m23;-mthumb;-mfloat-abi=soft
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is GNU, found in:
+        E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/4.3.1/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:8 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "arm-none-eabi-dlltool"
+      - "dlltool"
+    candidate_directories:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/"
+      - "E:/Clion/CLion 2026.1/bin/mingw/bin/"
+      - "F:/VM/bin/"
+      - "C:/Program Files (x86)/STMicroelectronics/stlink_server/"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/bin/"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/st-arm-clang/bin/"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/Ninja/bin/"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/STLink-gdb-server/bin/"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/STM32CubeProgrammer/bin/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/Microsoft MPI/Bin/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/"
+      - "E:/Git/cmd/"
+      - "C:/Program Files/nodejs/"
+      - "E:/cmd_command/"
+      - "D:/MATLAB_R2025a/runtime/win64/"
+      - "D:/MATLAB_R2025a/bin/"
+      - "C:/Users/34285/.local/bin/"
+      - "C:/Users/34285/AppData/Roaming/npm/"
+      - "C:/Users/34285/AppData/Local/agy/bin/"
+      - "C:/Users/34285/AppData/Local/Microsoft/WindowsApps/"
+      - "E:/VS User/Microsoft VS Code/bin/"
+      - "E:/Clion/CLion 2026.1/bin/"
+      - "D:/cursor/cursor/resources/app/bin/"
+      - "E:/Clion/CLion 2026.1/bin/ninja/win/x64/"
+    searched_directories:
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-dlltool.com"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-dlltool.exe"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-dlltool"
+      - "E:/Clion/CLion 2026.1/bin/mingw/bin/arm-none-eabi-dlltool.com"
+      - "E:/Clion/CLion 2026.1/bin/mingw/bin/arm-none-eabi-dlltool.exe"
+      - "E:/Clion/CLion 2026.1/bin/mingw/bin/arm-none-eabi-dlltool"
+      - "F:/VM/bin/arm-none-eabi-dlltool.com"
+      - "F:/VM/bin/arm-none-eabi-dlltool.exe"
+      - "F:/VM/bin/arm-none-eabi-dlltool"
+      - "C:/Program Files (x86)/STMicroelectronics/stlink_server/arm-none-eabi-dlltool.com"
+      - "C:/Program Files (x86)/STMicroelectronics/stlink_server/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files (x86)/STMicroelectronics/stlink_server/arm-none-eabi-dlltool"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/arm-none-eabi-dlltool.com"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/arm-none-eabi-dlltool.exe"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/arm-none-eabi-dlltool"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/bin/arm-none-eabi-dlltool.com"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/bin/arm-none-eabi-dlltool.exe"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/CMake/bin/arm-none-eabi-dlltool"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/st-arm-clang/bin/arm-none-eabi-dlltool.com"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/st-arm-clang/bin/arm-none-eabi-dlltool.exe"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/st-arm-clang/bin/arm-none-eabi-dlltool"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/Ninja/bin/arm-none-eabi-dlltool.com"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/Ninja/bin/arm-none-eabi-dlltool.exe"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/Ninja/bin/arm-none-eabi-dlltool"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/STLink-gdb-server/bin/arm-none-eabi-dlltool.com"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/STLink-gdb-server/bin/arm-none-eabi-dlltool.exe"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/STLink-gdb-server/bin/arm-none-eabi-dlltool"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/STM32CubeProgrammer/bin/arm-none-eabi-dlltool.com"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/STM32CubeProgrammer/bin/arm-none-eabi-dlltool.exe"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/STM32CubeProgrammer/bin/arm-none-eabi-dlltool"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/arm-none-eabi-dlltool.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/arm-none-eabi-dlltool"
+      - "C:/Program Files/Microsoft MPI/Bin/arm-none-eabi-dlltool.com"
+      - "C:/Program Files/Microsoft MPI/Bin/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files/Microsoft MPI/Bin/arm-none-eabi-dlltool"
+      - "C:/Windows/System32/arm-none-eabi-dlltool.com"
+      - "C:/Windows/System32/arm-none-eabi-dlltool.exe"
+      - "C:/Windows/System32/arm-none-eabi-dlltool"
+      - "C:/Windows/arm-none-eabi-dlltool.com"
+      - "C:/Windows/arm-none-eabi-dlltool.exe"
+      - "C:/Windows/arm-none-eabi-dlltool"
+      - "C:/Windows/System32/wbem/arm-none-eabi-dlltool.com"
+      - "C:/Windows/System32/wbem/arm-none-eabi-dlltool.exe"
+      - "C:/Windows/System32/wbem/arm-none-eabi-dlltool"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/arm-none-eabi-dlltool.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/arm-none-eabi-dlltool.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/arm-none-eabi-dlltool"
+      - "C:/Windows/System32/OpenSSH/arm-none-eabi-dlltool.com"
+      - "C:/Windows/System32/OpenSSH/arm-none-eabi-dlltool.exe"
+      - "C:/Windows/System32/OpenSSH/arm-none-eabi-dlltool"
+      - "C:/Program Files/dotnet/arm-none-eabi-dlltool.com"
+      - "C:/Program Files/dotnet/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files/dotnet/arm-none-eabi-dlltool"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/arm-none-eabi-dlltool.com"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files/Microsoft SQL Server/130/Tools/Binn/arm-none-eabi-dlltool"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/arm-none-eabi-dlltool.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/arm-none-eabi-dlltool"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/arm-none-eabi-dlltool.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/arm-none-eabi-dlltool"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/arm-none-eabi-dlltool.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/arm-none-eabi-dlltool"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/arm-none-eabi-dlltool.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/arm-none-eabi-dlltool"
+      - "C:/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/arm-none-eabi-dlltool.com"
+      - "C:/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/arm-none-eabi-dlltool"
+      - "E:/Git/cmd/arm-none-eabi-dlltool.com"
+      - "E:/Git/cmd/arm-none-eabi-dlltool.exe"
+      - "E:/Git/cmd/arm-none-eabi-dlltool"
+      - "C:/Program Files/nodejs/arm-none-eabi-dlltool.com"
+      - "C:/Program Files/nodejs/arm-none-eabi-dlltool.exe"
+      - "C:/Program Files/nodejs/arm-none-eabi-dlltool"
+      - "E:/cmd_command/arm-none-eabi-dlltool.com"
+      - "E:/cmd_command/arm-none-eabi-dlltool.exe"
+      - "E:/cmd_command/arm-none-eabi-dlltool"
+      - "D:/MATLAB_R2025a/runtime/win64/arm-none-eabi-dlltool.com"
+      - "D:/MATLAB_R2025a/runtime/win64/arm-none-eabi-dlltool.exe"
+      - "D:/MATLAB_R2025a/runtime/win64/arm-none-eabi-dlltool"
+      - "D:/MATLAB_R2025a/bin/arm-none-eabi-dlltool.com"
+      - "D:/MATLAB_R2025a/bin/arm-none-eabi-dlltool.exe"
+      - "D:/MATLAB_R2025a/bin/arm-none-eabi-dlltool"
+      - "C:/Users/34285/.local/bin/arm-none-eabi-dlltool.com"
+      - "C:/Users/34285/.local/bin/arm-none-eabi-dlltool.exe"
+      - "C:/Users/34285/.local/bin/arm-none-eabi-dlltool"
+      - "C:/Users/34285/AppData/Roaming/npm/arm-none-eabi-dlltool.com"
+      - "C:/Users/34285/AppData/Roaming/npm/arm-none-eabi-dlltool.exe"
+      - "C:/Users/34285/AppData/Roaming/npm/arm-none-eabi-dlltool"
+      - "C:/Users/34285/AppData/Local/agy/bin/arm-none-eabi-dlltool.com"
+      - "C:/Users/34285/AppData/Local/agy/bin/arm-none-eabi-dlltool.exe"
+      - "C:/Users/34285/AppData/Local/agy/bin/arm-none-eabi-dlltool"
+      - "C:/Users/34285/AppData/Local/Microsoft/WindowsApps/arm-none-eabi-dlltool.com"
+      - "C:/Users/34285/AppData/Local/Microsoft/WindowsApps/arm-none-eabi-dlltool.exe"
+      - "C:/Users/34285/AppData/Local/Microsoft/WindowsApps/arm-none-eabi-dlltool"
+      - "E:/VS User/Microsoft VS Code/bin/arm-none-eabi-dlltool.com"
+      - "E:/VS User/Microsoft VS Code/bin/arm-none-eabi-dlltool.exe"
+      - "E:/VS User/Microsoft VS Code/bin/arm-none-eabi-dlltool"
+      - "E:/Clion/CLion 2026.1/bin/arm-none-eabi-dlltool.com"
+      - "E:/Clion/CLion 2026.1/bin/arm-none-eabi-dlltool.exe"
+      - "E:/Clion/CLion 2026.1/bin/arm-none-eabi-dlltool"
+      - "D:/cursor/cursor/resources/app/bin/arm-none-eabi-dlltool.com"
+      - "D:/cursor/cursor/resources/app/bin/arm-none-eabi-dlltool.exe"
+      - "D:/cursor/cursor/resources/app/bin/arm-none-eabi-dlltool"
+      - "E:/Clion/CLion 2026.1/bin/ninja/win/x64/arm-none-eabi-dlltool.com"
+      - "E:/Clion/CLion 2026.1/bin/ninja/win/x64/arm-none-eabi-dlltool.exe"
+      - "E:/Clion/CLion 2026.1/bin/ninja/win/x64/arm-none-eabi-dlltool"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/dlltool.com"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/dlltool.exe"
+      - "E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/dlltool"
+      - "E:/Clion/CLion 2026.1/bin/mingw/bin/dlltool.com"
+    found: "E:/Clion/CLion 2026.1/bin/mingw/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "E:\\Clion\\CLion 2026.1\\bin\\mingw\\bin"
+        - "F:\\VM\\bin\\"
+        - "C:\\Program Files (x86)\\STMicroelectronics\\stlink_server"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\CMake\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\st-arm-clang\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\Ninja\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\STLink-gdb-server\\bin"
+        - "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\STM32CubeProgrammer\\bin"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\Microsoft MPI\\Bin\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Windows Kits\\8.1\\Windows Performance Toolkit\\"
+        - "E:\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "E:\\cmd_command"
+        - "D:\\MATLAB_R2025a\\runtime\\win64"
+        - "D:\\MATLAB_R2025a\\bin"
+        - "C:\\Users\\34285\\.local\\bin"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "C:\\Users\\34285\\AppData\\Local\\agy\\bin"
+        - "C:\\Users\\34285\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "E:\\VS User\\Microsoft VS Code\\bin"
+        - "E:\\Clion\\CLion 2026.1\\bin"
+        - "C:\\Users\\34285\\AppData\\Roaming\\npm"
+        - "D:\\cursor\\cursor\\resources\\app\\bin"
+        - "E:\\Clion\\CLion 2026.1\\bin\\ninja\\win\\x64"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/UART_to_RS485"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:1296 (message)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineASMCompiler.cmake:170 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      arm-none-eabi-gcc.exe (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623
+      Copyright (C) 2024 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-9qtgfr"
+      binary: "E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-9qtgfr"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-mcpu=cortex-m23 -mthumb -mfloat-abi=soft"
+      CMAKE_C_FLAGS_DEBUG: "-Og -g3 -g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-9qtgfr'
+        
+        Run Build Command(s): "E:/Clion/CLion 2026.1/bin/ninja/win/x64/ninja.exe" -v cmTC_7d706
+        [1/2] E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe   -mcpu=cortex-m23 -mthumb -mfloat-abi=soft  -fdiagnostics-color=always   -v -o CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj -c "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeCCompilerABI.c"
+        Using built-in specs.
+        COLLECT_GCC=E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe
+        Target: arm-none-eabi
+        Configured with: /build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/src/gcc/configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --target=arm-none-eabi --prefix=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw --libexecdir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/lib --infodir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/info --mandir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/man --htmldir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/html --pdfdir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/pdf --enable-languages=c,c++ --enable-mingw-wildcard --disable-decimal-float --disable-libffi --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libssp --disable-libstdcxx-pch --disable-nls --disable-shared --disable-threads --disable-tls --with-gnu-as --with-gnu-ld --with-headers=yes --with-newlib --with-python-dir=share/gcc-arm-none-eabi --with-sysroot=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/arm-none-eabi --with-libiconv-prefix=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-gmp=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-mpfr=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-mpc=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-isl=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-host-libstdcxx='-static-libgcc -Wl,-Bstatic,-lstdc++,-Bdynamic -lm' --with-pkgversion='GNU Tools for STM32 14.3.rel1.20251027-0700' --with-multilib-list=rmprofile,aprofile
+        Thread model: single
+        Supported LTO compression algorithms: zlib
+        gcc version 14.3.1 20250623 (GNU Tools for STM32 14.3.rel1.20251027-0700) 
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_7d706.dir/'
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v8-m.base/nofp -iprefix E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/ -isysroot E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi -D__USES_INITFINI__ E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_7d706.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -mlibarch=armv8-m.base -march=armv8-m.base -version -fdiagnostics-color=always -o C:\\Users\\34285\\AppData\\Local\\Temp\\ccKC1ikf.s
+        GNU C17 (GNU Tools for STM32 14.3.rel1.20251027-0700) version 14.3.1 20250623 (arm-none-eabi)
+        	compiled by GNU C version 7.3-win32 20180312, GMP version 6.2.1, MPFR version 3.1.6, MPC version 1.0.3, isl version isl-0.15-1-g835ea3a-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/lib/gcc/arm-none-eabi/14.3.1/../../../../include"
+        ignoring nonexistent directory "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi/usr/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/include
+         E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/include-fixed
+         E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include-fixed
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include
+        End of search list.
+        Compiler executable checksum: 6ff0de7787db02762f469a6076f3ba78
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_7d706.dir/'
+         E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv8-m.base -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj C:\\Users\\34285\\AppData\\Local\\Temp\\ccKC1ikf.s
+        GNU assembler version 2.44.0 (arm-none-eabi) using BFD version (GNU Tools for STM32 14.3.rel1.20251027-0700) 2.44.0.20250616
+        COMPILER_PATH=E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/
+        LIBRARY_PATH=E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v8-m.base/nofp/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../arm-none-eabi/lib/thumb/v8-m.base/nofp/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../arm-none-eabi/lib/
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.'
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "E:\\Clion\\CLion 2026.1\\bin\\cmake\\win\\x64\\bin\\cmake.exe" -E rm -f libcmTC_7d706.a && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-ar.exe qc libcmTC_7d706.a  CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-ranlib.exe libcmTC_7d706.a && cd ."
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/include]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+          add: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
+        end of search list found
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/include] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/include-fixed] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/arm-none-eabi/include]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include-fixed] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+        collapse include dir [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include] ==> [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/arm-none-eabi/include]
+        implicit include dirs: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/arm-none-eabi/14.3.1/include-fixed;E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/arm-none-eabi/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: 'E:/GD32/Clion/UART_to_RS485/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-9qtgfr']
+        ignore line: []
+        ignore line: [Run Build Command(s): "E:/Clion/CLion 2026.1/bin/ninja/win/x64/ninja.exe" -v cmTC_7d706]
+        ignore line: [[1/2] E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe   -mcpu=cortex-m23 -mthumb -mfloat-abi=soft  -fdiagnostics-color=always   -v -o CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj -c "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeCCompilerABI.c"]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-gcc.exe]
+        ignore line: [Target: arm-none-eabi]
+        ignore line: [Configured with: /build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/src/gcc/configure --build=x86_64-linux-gnu --host=x86_64-w64-mingw32 --target=arm-none-eabi --prefix=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw --libexecdir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/lib --infodir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/info --mandir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/man --htmldir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/html --pdfdir=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/share/doc/gcc-arm-none-eabi/pdf --enable-languages=c,c++ --enable-mingw-wildcard --disable-decimal-float --disable-libffi --disable-libgomp --disable-libmudflap --disable-libquadmath --disable-libssp --disable-libstdcxx-pch --disable-nls --disable-shared --disable-threads --disable-tls --with-gnu-as --with-gnu-ld --with-headers=yes --with-newlib --with-python-dir=share/gcc-arm-none-eabi --with-sysroot=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/arm-none-eabi --with-libiconv-prefix=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-gmp=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-mpfr=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-mpc=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-isl=/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/build-mingw/host-libs/usr --with-host-libstdcxx='-static-libgcc -Wl,-Bstatic,-lstdc++,-Bdynamic -lm' --with-pkgversion='GNU Tools for STM32 14.3.rel1.20251027-0700' --with-multilib-list=rmprofile,aprofile]
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 14.3.1 20250623 (GNU Tools for STM32 14.3.rel1.20251027-0700) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_7d706.dir/']
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/cc1.exe -quiet -v -imultilib thumb/v8-m.base/nofp -iprefix E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/ -isysroot E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi -D__USES_INITFINI__ E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_7d706.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mcpu=cortex-m23 -mthumb -mfloat-abi=soft -mlibarch=armv8-m.base -march=armv8-m.base -version -fdiagnostics-color=always -o C:\\Users\\34285\\AppData\\Local\\Temp\\ccKC1ikf.s]
+        ignore line: [GNU C17 (GNU Tools for STM32 14.3.rel1.20251027-0700) version 14.3.1 20250623 (arm-none-eabi)]
+        ignore line: [	compiled by GNU C version 7.3-win32 20180312  GMP version 6.2.1  MPFR version 3.1.6  MPC version 1.0.3  isl version isl-0.15-1-g835ea3a-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi/build/gnu-tools-for-stm32_14.3.rel1.20251027-0700/install-mingw/lib/gcc/arm-none-eabi/14.3.1/../../../../include"]
+        ignore line: [ignoring nonexistent directory "E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../arm-none-eabi/usr/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/include]
+        ignore line: [ E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+        ignore line: [ E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include]
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/include-fixed]
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/lib/gcc/../../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 6ff0de7787db02762f469a6076f3ba78]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_7d706.dir/']
+        ignore line: [ E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/as.exe -v -march=armv8-m.base -mfloat-abi=soft -meabi=5 -o CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj C:\\Users\\34285\\AppData\\Local\\Temp\\ccKC1ikf.s]
+        ignore line: [GNU assembler version 2.44.0 (arm-none-eabi) using BFD version (GNU Tools for STM32 14.3.rel1.20251027-0700) 2.44.0.20250616]
+        ignore line: [COMPILER_PATH=E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/]
+        ignore line: [LIBRARY_PATH=E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v8-m.base/nofp/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v8-m.base/nofp/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../arm-none-eabi/lib/thumb/v8-m.base/nofp/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/]
+        ignore line: [E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../arm-none-eabi/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-mcpu=cortex-m23' '-mthumb' '-mfloat-abi=soft' '-v' '-o' 'CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj' '-c' '-mlibarch=armv8-m.base' '-march=armv8-m.base' '-dumpdir' 'CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.']
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && "E:\\Clion\\CLion 2026.1\\bin\\cmake\\win\\x64\\bin\\cmake.exe" -E rm -f libcmTC_7d706.a && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-ar.exe qc libcmTC_7d706.a  CMakeFiles/cmTC_7d706.dir/CMakeCCompilerABI.c.obj && E:\\STM32CubeCLT\\STM32CubeCLT_1.21.0\\GNU-tools-for-STM32\\bin\\arm-none-eabi-ranlib.exe libcmTC_7d706.a && cd ."]
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+...

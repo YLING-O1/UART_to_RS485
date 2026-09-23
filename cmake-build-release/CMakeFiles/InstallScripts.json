@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/GD32/Clion/UART_to_RS485/cmake-build-release/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

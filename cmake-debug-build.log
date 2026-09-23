@@ -1,0 +1,161 @@
+Preset CMake variables:
+
+  CMAKE_BUILD_TYPE="Debug"
+  CMAKE_TOOLCHAIN_FILE:FILEPATH="E:/GD32/Clion/UART_to_RS485/cmake/arm-none-eabi-gcc.cmake"
+
+-- The C compiler identification is GNU 14.3.1
+-- The ASM compiler identification is GNU
+-- Found assembler: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/arm-none-eabi-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (1.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: E:/GD32/Clion/UART_to_RS485/cmake-build-debug
+[0/2] Re-checking globbed directories...
+[1/28] Building C object CMakeFiles/UART_to_RS485.dir/HLY/Src/UART_to_RS485.c.obj
+[2/28] Building C object CMakeFiles/UART_to_RS485.dir/src/gd32e23x_it.c.obj
+[3/28] Building C object CMakeFiles/UART_to_RS485.dir/src/systick.c.obj
+E:/GD32/Clion/UART_to_RS485/src/systick.c:38:1: warning: 'static' is not at beginning of declaration [-Wold-style-declaration]
+   38 | volatile static uint32_t delay;
+      | ^~~~~~~~
+[4/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_exti.c.obj
+[5/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_cmp.c.obj
+[6/28] Building C object CMakeFiles/UART_to_RS485.dir/src/main.c.obj
+E:/GD32/Clion/UART_to_RS485/src/main.c: In function 'main':
+E:/GD32/Clion/UART_to_RS485/src/main.c:93:28: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   93 |     printf("\r\nCK_SYS is %d", rcu_clock_freq_get(CK_SYS));
+      |                           ~^   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                            |   |
+      |                            int uint32_t {aka long unsigned int}
+      |                           %ld
+E:/GD32/Clion/UART_to_RS485/src/main.c:94:28: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   94 |     printf("\r\nCK_AHB is %d", rcu_clock_freq_get(CK_AHB));
+      |                           ~^   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                            |   |
+      |                            int uint32_t {aka long unsigned int}
+      |                           %ld
+E:/GD32/Clion/UART_to_RS485/src/main.c:95:29: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   95 |     printf("\r\nCK_APB1 is %d", rcu_clock_freq_get(CK_APB1));
+      |                            ~^   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                             |   |
+      |                             int uint32_t {aka long unsigned int}
+      |                            %ld
+E:/GD32/Clion/UART_to_RS485/src/main.c:96:29: warning: format '%d' expects argument of type 'int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   96 |     printf("\r\nCK_APB2 is %d", rcu_clock_freq_get(CK_APB2));
+      |                            ~^   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                             |   |
+      |                             int uint32_t {aka long unsigned int}
+      |                            %ld
+[7/28] Building C object CMakeFiles/UART_to_RS485.dir/src/gd32e230c_eval.c.obj
+[8/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_crc.c.obj
+[9/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_adc.c.obj
+[10/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_dbg.c.obj
+[11/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_dma.c.obj
+[12/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_fmc.c.obj
+[13/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_fwdgt.c.obj
+[14/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_pmu.c.obj
+[15/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_misc.c.obj
+[16/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_gpio.c.obj
+[17/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_syscfg.c.obj
+[18/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_i2c.c.obj
+[19/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_spi.c.obj
+[20/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_rcu.c.obj
+[21/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_rtc.c.obj
+[22/28] Building ASM object CMakeFiles/UART_to_RS485.dir/gcc_startup/startup_gd32e23x.S.obj
+[23/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_wwdgt.c.obj
+[24/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/CMSIS/GD/GD32E23x/Source/system_gd32e23x.c.obj
+[25/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c.obj
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_gettimeofday':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:71:37: warning: unused parameter 'tp' [-Wunused-parameter]
+   71 | int _gettimeofday (struct timeval * tp, struct timezone * tzp)
+      |                    ~~~~~~~~~~~~~~~~~^~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_kill':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:90:15: warning: unused parameter 'pid' [-Wunused-parameter]
+   90 | int _kill(int pid, int sig)
+      |           ~~~~^~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:90:24: warning: unused parameter 'sig' [-Wunused-parameter]
+   90 | int _kill(int pid, int sig)
+      |                    ~~~~^~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_write':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:103:16: warning: unused parameter 'file' [-Wunused-parameter]
+  103 | int _write(int file, char *ptr, int len)
+      |            ~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_close':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:113:16: warning: unused parameter 'file' [-Wunused-parameter]
+  113 | int _close(int file)
+      |            ~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_fstat':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:118:16: warning: unused parameter 'file' [-Wunused-parameter]
+  118 | int _fstat(int file, struct stat *st)
+      |            ~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_isatty':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:124:17: warning: unused parameter 'file' [-Wunused-parameter]
+  124 | int _isatty(int file)
+      |             ~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_lseek':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:129:16: warning: unused parameter 'file' [-Wunused-parameter]
+  129 | int _lseek(int file, int ptr, int dir)
+      |            ~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:129:26: warning: unused parameter 'ptr' [-Wunused-parameter]
+  129 | int _lseek(int file, int ptr, int dir)
+      |                      ~~~~^~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:129:35: warning: unused parameter 'dir' [-Wunused-parameter]
+  129 | int _lseek(int file, int ptr, int dir)
+      |                               ~~~~^~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_read':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:134:15: warning: unused parameter 'file' [-Wunused-parameter]
+  134 | int _read(int file, char *ptr, int len)
+      |           ~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_open':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:145:17: warning: unused parameter 'path' [-Wunused-parameter]
+  145 | int _open(char *path, int flags, ...)
+      |           ~~~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:145:27: warning: unused parameter 'flags' [-Wunused-parameter]
+  145 | int _open(char *path, int flags, ...)
+      |                       ~~~~^~~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_wait':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:151:16: warning: unused parameter 'status' [-Wunused-parameter]
+  151 | int _wait(int *status)
+      |           ~~~~~^~~~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_unlink':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:157:19: warning: unused parameter 'name' [-Wunused-parameter]
+  157 | int _unlink(char *name)
+      |             ~~~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_times':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:163:24: warning: unused parameter 'buf' [-Wunused-parameter]
+  163 | int _times(struct tms *buf)
+      |            ~~~~~~~~~~~~^~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_stat':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:168:17: warning: unused parameter 'file' [-Wunused-parameter]
+  168 | int _stat(char *file, struct stat *st)
+      |           ~~~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_link':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:174:17: warning: unused parameter 'old' [-Wunused-parameter]
+  174 | int _link(char *old, char *new)
+      |           ~~~~~~^~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:174:28: warning: unused parameter 'new' [-Wunused-parameter]
+  174 | int _link(char *old, char *new)
+      |                      ~~~~~~^~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c: In function '_execve':
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:186:19: warning: unused parameter 'name' [-Wunused-parameter]
+  186 | int _execve(char *name, char **argv, char **env)
+      |             ~~~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:186:32: warning: unused parameter 'argv' [-Wunused-parameter]
+  186 | int _execve(char *name, char **argv, char **env)
+      |                         ~~~~~~~^~~~
+E:/GD32/Clion/UART_to_RS485/Firmware/CMSIS/GD/GD32E23x/Source/syscalls.c:186:45: warning: unused parameter 'env' [-Wunused-parameter]
+  186 | int _execve(char *name, char **argv, char **env)
+      |                                      ~~~~~~~^~~
+[26/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_usart.c.obj
+[27/28] Building C object CMakeFiles/UART_to_RS485.dir/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_timer.c.obj
+[28/28] Linking C executable UART_to_RS485.elf
+E:/STM32CubeCLT/STM32CubeCLT_1.21.0/GNU-tools-for-STM32/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld.exe: warning: UART_to_RS485.elf has a LOAD segment with RWX permissions
+Memory region         Used Size  Region Size  %age Used
+           FLASH:        7828 B        32 KB     23.89%
+             RAM:        3544 B         6 KB     57.68%
+   text	   data	    bss	    dec	    hex	filename
+   7720	    108	   3444	  11272	   2c08	E:/GD32/Clion/UART_to_RS485/cmake-build-debug/UART_to_RS485.elf
+

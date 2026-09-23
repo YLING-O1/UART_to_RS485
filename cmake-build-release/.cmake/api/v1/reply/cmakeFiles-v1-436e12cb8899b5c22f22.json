@@ -1,0 +1,179 @@
+{
+	"globsDependent" : 
+	[
+		{
+			"expression" : "E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/*.c",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_adc.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_cmp.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_crc.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_dbg.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_dma.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_exti.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_fmc.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_fwdgt.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_gpio.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_i2c.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_misc.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_pmu.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_rcu.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_rtc.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_spi.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_syscfg.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_timer.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_usart.c",
+				"E:/GD32/Clion/UART_to_RS485/Firmware/GD32E23x_standard_peripheral/Source/gd32e23x_wwdgt.c"
+			]
+		},
+		{
+			"expression" : "E:/GD32/Clion/UART_to_RS485/HLY/Src/*.c",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"E:/GD32/Clion/UART_to_RS485/HLY/Src/app_bridge.c",
+				"E:/GD32/Clion/UART_to_RS485/HLY/Src/app_health.c",
+				"E:/GD32/Clion/UART_to_RS485/HLY/Src/app_modbus.c",
+				"E:/GD32/Clion/UART_to_RS485/HLY/Src/drv_gpio.c",
+				"E:/GD32/Clion/UART_to_RS485/HLY/Src/drv_rs485.c",
+				"E:/GD32/Clion/UART_to_RS485/HLY/Src/drv_uart.c",
+				"E:/GD32/Clion/UART_to_RS485/HLY/Src/drv_watchdog.c",
+				"E:/GD32/Clion/UART_to_RS485/HLY/Src/modbus_rtu.c"
+			]
+		},
+		{
+			"expression" : "E:/GD32/Clion/UART_to_RS485/src/*.c",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"E:/GD32/Clion/UART_to_RS485/src/gd32e230c_eval.c",
+				"E:/GD32/Clion/UART_to_RS485/src/gd32e23x_it.c",
+				"E:/GD32/Clion/UART_to_RS485/src/main.c",
+				"E:/GD32/Clion/UART_to_RS485/src/systick.c"
+			]
+		}
+	],
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "cmake-build-release/CMakeFiles/4.3.1/CMakeSystem.cmake"
+		},
+		{
+			"path" : "cmake/arm-none-eabi-gcc.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "cmake-build-release/CMakeFiles/4.3.1/CMakeCCompiler.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "cmake-build-release/CMakeFiles/4.3.1/CMakeASMCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Platform/Generic.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Platform/Generic.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/CMakeASMInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Compiler/GNU-ASM.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "E:/Clion/CLion 2026.1/bin/cmake/win/x64/share/cmake-4.3/Modules/Internal/CMakeASMLinkerInformation.cmake"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "E:/GD32/Clion/UART_to_RS485/cmake-build-release",
+		"source" : "E:/GD32/Clion/UART_to_RS485"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}
